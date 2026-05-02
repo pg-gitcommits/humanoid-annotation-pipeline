@@ -1,0 +1,38 @@
+<View>
+
+  <Image name="image" value="$image"/>
+
+  <RectangleLabels name="bbox" toName="image">
+    <Label value="person"/>
+    <Label value="object"/>
+    <Label value="tool"/>
+    <Label value="interface"/>
+    <Label value="surface"/>
+    <Label value="end_effector"/>
+  </RectangleLabels>
+
+  <PolygonLabels name="segmentation" toName="image">
+    <Label value="person"/>
+    <Label value="object"/>
+    <Label value="tool"/>
+    <Label value="interface"/>
+    <Label value="surface"/>
+    <Label value="end_effector"/>
+  </PolygonLabels>
+
+  <Choices name="action_phase" toName="image">
+    <Choice value="reaching"/>
+    <Choice value="grasping"/>
+    <Choice value="holding"/>
+    <Choice value="placing"/>
+    <Choice value="releasing"/>
+    <Choice value="idle"/>
+  </Choices>
+
+  <TextArea name="instruction" toName="image"
+            placeholder="e.g. pick up the tool on the left"
+            maxSubmissions="1"
+            editable="true"
+            rows="2"/>
+
+</View>
